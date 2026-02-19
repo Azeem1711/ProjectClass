@@ -12,4 +12,17 @@ public class ClassA {
 	private void method3() {
 		System.out.println("3");
 	}
+	
+	private void java() {
+		System.out.println("JAVA");
+	}
+	
+	private void api() {
+		System.out.println("API");
+	}
+	
+	private void appium() {
+		System.out.println("APPIUM");
+	}
+	
 }
